@@ -1,0 +1,43 @@
+# Git and repository metadata
+.git
+.gitignore
+.gitattributes
+
+# Secrets and local environment
+.env
+.env.*
+.venv
+venv
+.uv
+
+# Python caches and build output
+__pycache__
+*.py[cod]
+*.egg-info
+build
+dist
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.pyright
+.coverage
+.coverage.*
+htmlcov
+*.log
+
+# Editors and OS files
+.idea
+.vscode
+.fleet
+*.swp
+.DS_Store
+Thumbs.db
+
+# Files that are only useful outside the runtime image
+README.md
+architecture.md
+tools.md
+docker-compose.yaml
+docker-compose.override.yml
+Dockerfile
+.dockerignore

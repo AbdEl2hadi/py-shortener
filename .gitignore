@@ -1,0 +1,43 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.envrc
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.uv/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checkers and linters
+.ruff_cache/
+.mypy_cache/
+.pyright/
+
+# Logs
+*.log
+
+# Editors and OS files
+.idea/
+.vscode/
+.fleet/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local Compose overrides
+docker-compose.override.yml
